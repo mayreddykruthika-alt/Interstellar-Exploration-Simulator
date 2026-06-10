@@ -1,0 +1,46 @@
+.app {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0a0e27 0%, #0a0c12 100%);
+}
+
+.glass-card {
+    background: rgba(15, 20, 35, 0.75);
+    backdrop-filter: blur(12px);
+    border-radius: 1.5rem;
+    border: 1px solid rgba(0, 255, 255, 0.2);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+}
+
+.glass-card:hover {
+    border-color: rgba(0, 255, 255, 0.4);
+    box-shadow: 0 8px 32px rgba(0, 255, 255, 0.1);
+}
+
+.badge {
+    background: rgba(0, 255, 255, 0.15);
+    border-radius: 2rem;
+    padding: 0.25rem 0.75rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: #00ffff;
+}
+
+button {
+    border: none;
+    color: white;
+    font-weight: 600;
+    border-radius: 0.5rem;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
